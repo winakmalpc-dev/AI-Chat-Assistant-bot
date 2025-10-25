@@ -80,7 +80,7 @@ npm start
 
 #### Option 3: Vercel (One-Click)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=your-repo-url)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/winakmalpc-dev/AI-Chat-Assistant-bot.git)
 
 ## 🔧 Configuration
 
